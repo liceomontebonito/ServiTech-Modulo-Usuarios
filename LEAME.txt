@@ -1,0 +1,68 @@
+EVIDENCIA GA7-220501096-AA2-EV01
+Codificacion de modulos del software
+Proyecto formativo: ServiTech
+Aprendiz: Daniel Steven Galvez Ramirez
+Docente: Delia Mar Herazo
+Programa: Tecnologia en Desarrollo de Software (ADSO) - 228118
+
+------------------------------------------------------------
+1. QUE HACE ESTE MODULO
+------------------------------------------------------------
+Este modulo corresponde a la gestion de usuarios del proyecto
+ServiTech. Se codifico en Java usando JDBC para conectarse a la
+base de datos MySQL "servitech" que ya se habia creado en la
+evidencia GA6-220501096-AA2-EV03.
+
+El modulo permite hacer las 4 operaciones basicas sobre la tabla
+Usuario:
+- Insertar un usuario nuevo.
+- Consultar todos los usuarios o uno por su id.
+- Actualizar los datos de un usuario.
+- Eliminar un usuario.
+
+------------------------------------------------------------
+2. ESTRUCTURA DEL PROYECTO (PAQUETES)
+------------------------------------------------------------
+src/modelo    -> clase Usuario.java (representa la tabla Usuario)
+src/conexion  -> clase ConexionBD.java (abre y cierra la conexion JDBC)
+src/dao       -> clase UsuarioDAO.java (consultas SQL: insertar,
+                 consultar, actualizar, eliminar)
+src/app       -> clase Principal.java (menu en consola para probar
+                 el modulo)
+
+Se organizo el codigo en paquetes porque asi lo pide el estandar
+de codificacion visto en la guia: separar el modelo, la conexion
+y la logica de acceso a datos, en lugar de tener todo en una sola
+clase.
+
+------------------------------------------------------------
+3. ESTANDAR DE CODIFICACION USADO
+------------------------------------------------------------
+- Clases: PascalCase (Usuario, ConexionBD, UsuarioDAO, Principal)
+- Metodos y variables: camelCase (insertarUsuario, idUsuario,
+  correoElectronico)
+- Paquetes: minusculas (modelo, conexion, dao, app)
+- Se uso PreparedStatement para evitar inyeccion SQL.
+
+------------------------------------------------------------
+4. COMO PROBARLO (PASO A PASO)
+------------------------------------------------------------
+1. Abrir el proyecto en un IDE de Java (Eclipse, NetBeans o
+   IntelliJ).
+2. Agregar el conector de MySQL (mysql-connector-j.jar) a las
+   librerias del proyecto. Se puede descargar de la pagina
+   oficial de MySQL (Connector/J).
+3. Tener MySQL Server encendido y la base de datos "servitech"
+   ya creada con sus tablas.
+4. Abrir el archivo src/conexion/ConexionBD.java y cambiar el
+   usuario y la contrasena por los que yo tengo en mi MySQL local.
+5. Ejecutar la clase src/app/Principal.java.
+6. Probar las opciones del menu (insertar, consultar, actualizar,
+   eliminar).
+
+------------------------------------------------------------
+5. REPOSITORIO
+------------------------------------------------------------
+El enlace del repositorio de GitHub donde se subio este modulo
+esta en el archivo "enlace_repositorio.txt" que va dentro de
+esta misma carpeta.
